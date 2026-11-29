@@ -3,7 +3,7 @@ Code and data for percolation-resolved pore characterization and methane diffusi
 
 ## Directory structure
 
-- `pseudomaterials/` — Example disordered porous structures used in the simulations.
+- `pseudomaterials/` — Example disordered porous structures used for benchmark of Zeo++, PoreBlazer, and Mofography.
 - `blocking_sphere_generation/` — Generates blocking spheres for accessible pore regions.
 - `mc_example/` — Example Monte Carlo (MC) setup using `InvertBlockPockets` to initialize methane within the percolating pore network.
 - `md_example/` — Example molecular dynamics simulation for methane diffusion.
