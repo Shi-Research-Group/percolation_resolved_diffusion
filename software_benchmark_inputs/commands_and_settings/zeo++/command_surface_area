@@ -1,0 +1,1 @@
+./network -r rad.rad -mass mass.mass -ha -sa 1.82 1.82 50000 "$CIF_FILE"

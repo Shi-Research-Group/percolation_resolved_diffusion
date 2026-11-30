@@ -1,0 +1,1 @@
+./network -r rad.rad -mass mass.mass -ha -res output_file_ha.res "$CIF_FILE"
