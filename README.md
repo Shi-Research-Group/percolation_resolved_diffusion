@@ -3,7 +3,7 @@ Code and data for percolation-resolved pore characterization and methane diffusi
 
 ## Directory structure
 
-- `software_benchmark_inputs/` — Parameters and example porous structures (including disordered porous materials and pseudomaterials) used for benchmark of Zeo++, PoreBlazer, and Mofography. (material structures are from Shi, K. et al. Two-Dimensional Energy Histograms as Features for Machine Learning to Predict Adsorption in Diverse Nanoporous Materials. https://doi.org/10.1021/acs.jctc.2c00798).
+- `software_benchmark_inputs/` — Parameters and material structures (including disordered porous materials and pseudomaterials) used for benchmark of Zeo++, PoreBlazer, and Mofography. (material structures are from Shi, K. et al. Two-Dimensional Energy Histograms as Features for Machine Learning to Predict Adsorption in Diverse Nanoporous Materials. https://doi.org/10.1021/acs.jctc.2c00798).
 - `blocking_sphere_generation/` — Generates blocking spheres for accessible pore regions.
 - `mc_example/` — Example Monte Carlo (MC) setup using `InvertBlockPockets` to initialize methane within the percolating pore network.
 - `md_example/` — Example molecular dynamics simulation for methane diffusion.
