@@ -11,7 +11,7 @@ xxx.atoms
 ! Helium atom sigma (A), helium atom epsilon (K), temperature (K), cutoff distance (A)
 ! Nitrogen atom sigma (A)
 ! Number of samples per atom for the surface area calculation
-! 0.5: Cubelet size (A)
+! 0.5: Cubelet size (A), 0.2 for pseudomaterials
 ! Largest anticipated pore diameter (A), size of the bin for PSD (A)
 ! Random number seed
 ! Visualization options: 1 -xyz, 2 - grd, 3 - both; 0 - none
