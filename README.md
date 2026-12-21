@@ -9,4 +9,4 @@ Code and data for percolation-resolved pore characterization and methane diffusi
 - `md_example/` — Example molecular dynamics simulation for methane diffusion.
 - `property_calculation/` — Scripts for calculating structural and topology-related properties using Mofography.
 
-Reference: Zheng, C.; Gopalan, A.; Shi, K. Revisiting Percolation and Molecular Diffusion in Disordered Pore Networks (https://doi.org/10.26434/chemrxiv.15011012/v1).
+Reference: Chao Zheng, Arun Gopalan, Kaihang Shi; Revisiting percolation and molecular diffusion in disordered pore networks. J. Mater. Chem. A 2026; https://doi-org.gate.lib.buffalo.edu/10.1039/d6ta09314k
